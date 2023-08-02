@@ -10,7 +10,8 @@ Program Users Collection: In this collection, we store information about users w
 ### certificateTemplates
 This collection holds data relevant to certificate issuance. It includes the certificate URL, solution ID, issuer information, and criteria for issuing certificates. With this information, we can efficiently generate and manage certificates for program participants.
 
-### certificateBaseTemplates: Here, we store standardized certificate names and their corresponding URLs. These base templates can be mapped to certificate templates, streamlining the certificate generation process and ensuring consistent formatting across the platform.
+### certificateBaseTemplates
+Here, we store standardized certificate names and their corresponding URLs. These base templates can be mapped to certificate templates, streamlining the certificate generation process and ensuring consistent formatting across the platform.
 
 ### userExtension
 Within this collection, we keep track of additional user-specific attributes. For instance, we record whether a user is a program designer or manager for a particular program, enabling role-based functionalities and permissions.
