@@ -7,7 +7,6 @@ The managed Learn core service folder structure is designed to organize the diff
 │   └── db
 ├── controllers
 │   ├── v1
-│   │   └── cloud-services
 │   └── v2
 ├── generics
 │   ├── constants
@@ -21,8 +20,6 @@ The managed Learn core service folder structure is designed to organize the diff
 ├── keycloak-public-keys
 ├── locales
 ├── migrations
-│   ├── entity-generalisation-5.0
-│   └── programs-startDate-EndDate-6.0
 ├── models
 ├── module
 │   ├── admin
@@ -70,7 +67,6 @@ The managed Learn core service folder structure is designed to organize the diff
 ├── release-notes
 ├── routes
 ├── template
-│   └── qr-code
 └── test
 </pre>
 
